@@ -1,0 +1,15 @@
+{
+  "organization": "石川県",
+  "publishedAt": "2026-11-18",
+  "title": "県関係人口ポータルサイト「いしかわのWa!」への不正アクセス",
+  "summary": "契約先の石川コンピュータ・センターから、サイトの基盤であるNEC製「NEC応援経済圏構築プラットフォーム」が不正アクセスを受けたとの報告があった。11月16日にNECが兆候を検知し、利用者4名分の氏名と内部管理用IDが漏洩した可能性がある。サイトは閉鎖して調査中。",
+  "category": "不正アクセス",
+  "industry": "行政・自治体",
+  "records": { "count": 4 },
+  "dataTypes": ["氏名", "内部管理用ID"],
+  "occurredAt": "2026-11-16",
+  "discoveredAt": "2026-11-16",
+  "reports": [
+    { "date": "2026-11-18", "url": "https://www.pref.ishikawa.lg.jp/shinkou/documents/ishikawanowa1118.pdf", "summary": "「いしかわのWa!」への不正アクセスについて" }
+  ]
+}

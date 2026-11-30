@@ -1,0 +1,14 @@
+{
+  "organization": "LEGOLAND Japan合同会社",
+  "publishedAt": "2026-11-18",
+  "title": "年間パスポート購入者の個人情報への不正アクセス",
+  "summary": "年間パスポート販売に利用するaccesso Technology Group社のプラットフォームの脆弱性を突いた不正アクセスが11月15日未明に報告され、購入者（有効期限切れ含む）約15万名の氏名、生年月日、性別、住所、メールアドレス、電話番号、パスポートのバーコード番号が漏洩した可能性がある。クレジットカード情報・銀行口座情報は対象外。",
+  "category": "不正アクセス",
+  "industry": "サービス",
+  "records": { "count": 150000, "qualifier": "約" },
+  "dataTypes": ["氏名", "生年月日", "性別", "住所", "メールアドレス", "電話番号", "年間パスポートのバーコード番号"],
+  "discoveredAt": "2026-11-15",
+  "reports": [
+    { "date": "2026-11-18", "url": "https://www.legoland.jp/operation/news/news-release/news20261118/", "summary": "年間パスポートご購入者様の個人情報への不正アクセスに関するお詫びとお知らせ" }
+  ]
+}
