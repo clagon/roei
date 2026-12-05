@@ -1,0 +1,13 @@
+{
+  "organization": "株式会社USEN NETWORKS",
+  "publishedAt": "2026-11-24",
+  "title": "メール誤送信により顧客情報4,548件を販売代理店に送信",
+  "summary": "USEN NETWORKSの担当者が業務メールに顧客情報を含む社内ファイルを誤って添付（リンク送信）し、販売代理店4社に4,548件の情報が送られた。氏名・名称、連絡先、契約・請求情報が含まれ、決済情報は含まれない。4社からデータ削除の回答を得ている。",
+  "category": "誤送信",
+  "industry": "IT・通信",
+  "records": { "count": 4548 },
+  "dataTypes": ["氏名・名称", "連絡先", "契約情報", "請求情報"],
+  "reports": [
+    { "date": "2026-11-24", "url": "https://usen-networks.co.jp/news/pkobo_news/upload/104-0link_file.pdf", "summary": "メール誤送信による個人情報漏えいに関するお詫びとご報告" }
+  ]
+}

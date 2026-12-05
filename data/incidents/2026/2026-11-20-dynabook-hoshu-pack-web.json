@@ -1,0 +1,14 @@
+{
+  "organization": "Dynabook株式会社",
+  "publishedAt": "2026-11-20",
+  "title": "「保守パック Web」サーバへの不正アクセスで約23万件の登録情報が漏えいした可能性",
+  "summary": "Dynabookの法人向け「保守パック Web」サーバに11月10日、外部から不正アクセスがあり、契約企業の会社名・担当者氏名・連絡先・製品情報・ログインID／パスワードなど約23万件が漏えいした可能性がある。流出や不正利用の事実は確認されておらず、サイトを閉鎖した。",
+  "category": "不正アクセス",
+  "industry": "IT・通信",
+  "records": { "count": 230000, "qualifier": "約" },
+  "dataTypes": ["会社名", "住所", "電話番号", "メールアドレス", "担当者氏名", "製品情報", "ログインID／パスワード"],
+  "discoveredAt": "2026-11-10",
+  "reports": [
+    { "date": "2026-11-20", "url": "https://dynabook.com/sites/default/files/corporate/pdf/news/%E3%80%90HP%E3%80%91%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_20261120.pdf", "summary": "サーバご登録情報の流出の可能性に関するお詫びとお知らせ" }
+  ]
+}

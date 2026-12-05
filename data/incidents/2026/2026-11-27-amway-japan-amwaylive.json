@@ -1,0 +1,11 @@
+{
+  "organization": "日本アムウェイ合同会社",
+  "publishedAt": "2026-11-27",
+  "title": "会員向けサイト「amwaylive」の一部会員アカウントへの不正アクセス",
+  "summary": "日本アムウェイの会員向けサイト amwaylive で一部会員アカウントへの不正アクセスを確認。サービスを停止し、アカウント情報の変更や本人が承認していない注文への対応、原因・影響範囲の調査を進めている。",
+  "category": "不正アクセス",
+  "industry": "サービス",
+  "reports": [
+    { "date": "2026-11-27", "url": "https://www.amway.co.jp/news/detail/news20261127_1.html", "summary": "amwayliveにおける一部会員アカウントへの不正アクセスについて" }
+  ]
+}
