@@ -1,0 +1,14 @@
+{
+  "organization": "株式会社インターネットイニシアティブ（IIJ）",
+  "publishedAt": "2026-11-30",
+  "title": "「ISP向けMailSaaSソリューション」への不正アクセス",
+  "summary": "ISP・ケーブルテレビ事業者向けの「ISP向けMailSaaSソリューション」を構成するサーバー1台が不正アクセスを受け、情報が外部から参照されたことを確認。最大13事業者のメールアドレスおよびメールパスワード情報が最大309,342件漏えいした可能性がある。他のIIJサービスへの被害は確認されていない。",
+  "category": "不正アクセス",
+  "industry": "IT・通信",
+  "records": { "count": 309342, "qualifier": "最大" },
+  "dataTypes": ["メールアドレス", "メールパスワード"],
+  "discoveredAt": "2026-11-26",
+  "reports": [
+    { "date": "2026-11-30", "url": "https://www.iij.ad.jp/news/pressrelease/2026/1130.html", "summary": "「ISP向けMailSaaSソリューション」への不正アクセスについて" }
+  ]
+}
