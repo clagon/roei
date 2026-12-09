@@ -1,0 +1,22 @@
+{
+  "organization": "株式会社パル（PAL CLOSET）",
+  "publishedAt": "2026-12-02",
+  "title": "PAL CLOSET への不正アクセスによる会員情報漏えい",
+  "summary": "PAL CLOSET のシステムが2026年12月1日に外部から不正アクセスを受け、システムの脆弱性が悪用された。第一報では一部顧客の情報が漏えいした可能性とし、第二報で会員情報約960万件（うち注文情報約408万件）の流出と判断した。クレジットカード情報は保持しておらず対象外。警察と個人情報保護委員会へ報告済み。",
+  "category": "不正アクセス",
+  "industry": "小売・EC",
+  "records": { "count": 9600000, "qualifier": "約" },
+  "discoveredAt": "2026-12-01",
+  "reports": [
+    {
+      "date": "2026-12-02",
+      "url": "https://www.palcloset.jp/display/article/detail/?acd=261202all_004",
+      "summary": "第一報：サイトへの不正アクセスと一部顧客情報漏えいの可能性"
+    },
+    {
+      "date": "2026-12-08",
+      "url": "https://www.palcloset.jp/display/article/detail/?acd=261208all_001&b=",
+      "summary": "第二報：会員情報約960万件の流出と判断"
+    }
+  ]
+}
