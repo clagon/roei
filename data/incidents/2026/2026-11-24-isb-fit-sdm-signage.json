@@ -1,0 +1,13 @@
+{
+  "organization": "株式会社アイ・エス・ビー",
+  "publishedAt": "2026-11-24",
+  "title": "MDMサービス「FiT SDM」「FiT サイネージ」への不正アクセス",
+  "summary": "2026年11月24日、同社が運用するMDM「FiT SDM」とデジタルサイネージ「FiT サイネージ」のサーバーで不正アクセスの痕跡を確認し、両サービスを停止。11月30日の第二報時点で外部へのデータ流出は確認されておらず、環境の再構築と調査を継続している。",
+  "category": "不正アクセス",
+  "industry": "IT・通信",
+  "occurredAt": "2026-11-24",
+  "discoveredAt": "2026-11-24",
+  "reports": [
+    { "date": "2026-11-30", "url": "https://www.isb.co.jp/newsroom/general-news/release20261130/", "summary": "第二報：調査経過と対応状況（現時点でデータ流出は確認されていない）" }
+  ]
+}
