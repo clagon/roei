@@ -1,0 +1,19 @@
+{
+  "organization": "西武ホールディングス・西武・プリンスホテルズワールドワイド",
+  "publishedAt": "2026-12-07",
+  "title": "SEIBU PRINCE CLUB 会員情報への不正アクセスによる漏えい",
+  "summary": "Seibu Prince Global Rewards アプリが会員誌表示に使う仕組みに第三者が直接アクセスを繰り返し、2026年11月19日〜12月1日にSEIBU PRINCE CLUBの会員情報約286万人分が漏えいした。ログインパスワード・クレジットカード番号は含まれない。",
+  "category": "不正アクセス",
+  "industry": "サービス",
+  "records": { "count": 2860000, "qualifier": "約" },
+  "dataTypes": ["お客さま番号", "氏名", "生年月日", "性別", "住所", "電話番号", "メールアドレス", "ポイント数", "PASMO番号"],
+  "occurredAt": "2026-11-19",
+  "discoveredAt": "2026-12-04",
+  "reports": [
+    {
+      "date": "2026-12-07",
+      "url": "https://www.seibuholdings.co.jp//file/20261207_spcweb_jp.pdf",
+      "summary": "SEIBU PRINCE CLUB 会員情報への不正アクセスに関するお詫びとお知らせ"
+    }
+  ]
+}
