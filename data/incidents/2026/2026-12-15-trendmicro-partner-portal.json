@@ -1,0 +1,16 @@
+{
+  "organization": "トレンドマイクロ株式会社",
+  "publishedAt": "2026-12-15",
+  "title": "「NemesIIS」を悪用した攻撃により法人向けパートナーポータル登録者情報が漏洩",
+  "summary": "Microsoft IISの脆弱性「NemesIIS」を悪用した攻撃により、IISサーバ1台から法人向けパートナーポータル登録者の情報の一部が漏洩した。パスワードは全てリセット済みで、不正ログインは確認されていない。製品・サービスへの影響はない。",
+  "category": "不正アクセス",
+  "industry": "IT・通信",
+  "dataTypes": ["氏名", "会社名", "メールアドレス", "ユーザー名", "ログイン用パスワード"],
+  "reports": [
+    {
+      "date": "2026-12-15",
+      "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
+      "summary": "法人向けパートナーポータル登録者情報の漏洩に関するお知らせ（12月17日にタイトルを更新）"
+    }
+  ]
+}
