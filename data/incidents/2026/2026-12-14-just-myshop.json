@@ -1,0 +1,18 @@
+{
+  "organization": "Just MyShop",
+  "publishedAt": "2026-12-14",
+  "title": "「Just MyShop」への不正アクセスによる会員情報の閲覧可能性",
+  "summary": "「Just MyShop」に外部から不正なアクセスがあり、会員情報が閲覧可能な状態にあったことが12月8日に判明した。閲覧された事実は確認されていない。対象は最大1,485,216件で、パスワードとクレジットカード情報は含まない。",
+  "category": "不正アクセス",
+  "industry": "小売・EC",
+  "records": { "count": 1485216, "qualifier": "最大" },
+  "dataTypes": ["氏名", "生年月日", "住所", "電話番号", "メールアドレス", "会員種別", "法人名"],
+  "discoveredAt": "2026-12-08",
+  "reports": [
+    {
+      "date": "2026-12-14",
+      "url": "https://www.justmyshop.com/top/info/info_2026121401.html",
+      "summary": "会員情報が閲覧可能な状態にあったことを公表。"
+    }
+  ]
+}
