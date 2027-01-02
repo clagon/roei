@@ -7,7 +7,10 @@
   "industry": "行政・自治体",
   "occurredAt": "2026-07-30",
   "discoveredAt": "2026-11-12",
+  "records": { "count": 61000, "qualifier": "約" },
+  "dataTypes": ["氏名", "メールアドレス", "電話番号", "住所"],
   "reports": [
-    { "date": "2026-11-20", "url": "https://www.digital.go.jp/press/a966ee61-478c-4194-8f13-f97599fae986", "summary": "GSSのファイル共有サービス上のファイルの漏えいの可能性について" }
+    { "date": "2026-11-20", "url": "https://www.digital.go.jp/press/a966ee61-478c-4194-8f13-f97599fae986", "summary": "GSSのファイル共有サービス上のファイルの漏えいの可能性について" },
+    { "date": "2026-12-28", "url": "https://www.digital.go.jp/en/press/2d392f0d-68ee-4c04-af72-9902e8dad315", "summary": "続報：個人情報を含むファイルの漏えいの可能性（約6.1万件）を確認" }
   ]
 }
